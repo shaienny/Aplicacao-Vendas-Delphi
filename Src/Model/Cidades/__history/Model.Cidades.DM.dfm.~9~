@@ -1,0 +1,37 @@
+object ModelCidadesDM: TModelCidadesDM
+  OldCreateOrder = False
+  Height = 470
+  Width = 668
+  object DS1: TIBDatabase
+    Left = 32
+    Top = 48
+  end
+  object Q1: TIBTransaction
+    Left = 104
+    Top = 48
+  end
+  object IB1: TIBQuery
+    Left = 168
+    Top = 48
+  end
+  object DS2: TDataSource
+    Left = 224
+    Top = 48
+  end
+  object DS3: TIBDatabase
+    Left = 328
+    Top = 48
+  end
+  object Q2: TIBTransaction
+    Left = 400
+    Top = 48
+  end
+  object IB2: TIBQuery
+    Left = 464
+    Top = 48
+  end
+  object DS4: TDataSource
+    Left = 520
+    Top = 48
+  end
+end

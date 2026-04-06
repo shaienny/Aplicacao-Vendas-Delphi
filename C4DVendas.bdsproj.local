@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/04/01 21:04:08.592.pas,C:\Users\shaienny.rezende\Documents\Borland Studio Projects\Unit1.pas=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\View\View.Principal.pas</Transaction>
+    <Transaction>2026/04/01 21:04:08.592.dfm,C:\Users\shaienny.rezende\Documents\Borland Studio Projects\Unit1.dfm=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\View\View.Principal.dfm</Transaction>
+    <Transaction>2026/04/01 21:04:33.543.bdsproj,C:\Users\shaienny.rezende\Documents\Borland Studio Projects\Project1.bdsproj=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\C4DVendas.bdsproj</Transaction>
+    <Transaction>2026/04/03 13:33:00.724.bdsproj,C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\C4DVendas.bdsproj=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\C4DVendas.bdsproj</Transaction>
+    <Transaction>2026/04/03 14:56:36.426.pas,C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Unit1.pas=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\Model\Conexao\Model.Conexao.DM.pas</Transaction>
+    <Transaction>2026/04/03 14:56:36.426.dfm,C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Unit1.dfm=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\Model\Conexao\Model.Conexao.DM.dfm</Transaction>
+    <Transaction>2026/04/03 15:13:10.386.pas,C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Unit1.pas=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\Model\Cidades\Model.Cidades.DM.pas</Transaction>
+    <Transaction>2026/04/03 15:13:10.386.dfm,C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Unit1.dfm=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\Model\Cidades\Model.Cidades.DM.dfm</Transaction>
+    <Transaction>2026/04/05 18:01:27.157.pas,C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Unit1.pas=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\View\Cidades\View.Cidades.Buscar.pas</Transaction>
+    <Transaction>2026/04/05 18:01:27.157.dfm,C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Unit1.dfm=C:\Users\shaienny.rezende\Desktop\Aliare - Shaienny\Vendas\Src\View\Cidades\View.Cidades.Buscar.dfm</Transaction>
+  </Transactions>
+</BorlandProject>

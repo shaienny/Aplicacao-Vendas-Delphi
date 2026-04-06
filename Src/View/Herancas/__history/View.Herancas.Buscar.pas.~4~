@@ -1,0 +1,36 @@
+unit View.Herancas.Buscar;
+
+interface
+
+uses
+  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms,
+  Dialogs, StdCtrls, Buttons, ExtCtrls, Grids, DBGrids;
+
+type
+  TViewHerancasBuscar = class(TForm)
+    pnTopo: TPanel;
+    pnRodape: TPanel;
+    pnGrid: TPanel;
+    lb1: TLabel;
+    edtBuscar: TEdit;
+    rg1: TRadioGroup;
+    btnCadastrar: TBitBtn;
+    btnUtilizar: TBitBtn;
+    btnFechar: TBitBtn;
+    grd1: TDBGrid;
+    pnTotal: TPanel;
+    lbTotal: TLabel;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  ViewHerancasBuscar: TViewHerancasBuscar;
+
+implementation
+
+{$R *.dfm}
+
+end.

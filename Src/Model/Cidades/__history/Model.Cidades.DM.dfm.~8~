@@ -1,0 +1,34 @@
+object ModelCidadesDM: TModelCidadesDM
+  OldCreateOrder = False
+  Height = 470
+  Width = 668
+  object TIBQuery
+    Database = ModelConexaoDM.DSQCidadesCadastro
+    DataSource = DS_QCidadesCadastro
+    SQL.Strings = (
+      'select * from cidades')
+    Left = 88
+    Top = 56
+  end
+  object QCidadesBusca: TIBQuery
+    Database = ModelConexaoDM.DSQCidadesCadastro
+    Left = 360
+    Top = 72
+  end
+  object DS_QCidadesCadastro: TDataSource
+    Left = 200
+    Top = 56
+  end
+  object DS_QCidadesBusca: TDataSource
+    Left = 464
+    Top = 72
+  end
+  object Q_TCidadesCadastro: TIBTransaction
+    Left = 152
+    Top = 136
+  end
+  object Q_TCidadesBusca: TIBTransaction
+    Left = 440
+    Top = 160
+  end
+end

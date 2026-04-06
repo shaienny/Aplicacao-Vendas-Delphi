@@ -1,0 +1,27 @@
+unit Model.Cidades.DM;
+
+interface
+
+uses
+  SysUtils, Classes, DB, IBCustomDataSet, IBQuery, IBDatabase, Model.Conexao.DM;
+
+type
+  TModelCidadesDM = class(TDataModule)
+    Q1: TIBDatabase;
+    Q2: TIBTransaction;
+    IB1: TIBQuery;
+    DS1: TDataSource;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  ModelCidadesDM: TModelCidadesDM;
+
+implementation
+
+{$R *.dfm}
+
+end.

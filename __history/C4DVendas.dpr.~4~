@@ -1,0 +1,18 @@
+program C4DVendas;
+
+uses
+  Forms,
+  View.Principal in 'Src\View\View.Principal.pas' {ViewPrincipal},
+  Model.Conexao.DM in 'Src\Model\Conexao\Model.Conexao.DM.pas' {ModelConexaoDM: TDataModule},
+  Model.Cidades.DM in 'Src\Model\Cidades\Model.Cidades.DM.pas' {DataModule1: TDataModule};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.Title := 'Aplicação Vendas - Delphi';
+  Application.CreateForm(TViewPrincipal, ViewPrincipal);
+  Application.CreateForm(TModelConexaoDM, ModelConexaoDM);
+  Application.CreateForm(TDataModule1, DataModule1);
+  Application.Run;
+end.

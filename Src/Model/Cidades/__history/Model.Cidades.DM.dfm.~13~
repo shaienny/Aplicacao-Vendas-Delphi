@@ -1,0 +1,35 @@
+object ModelCidadesDM: TModelCidadesDM
+  OldCreateOrder = False
+  Height = 470
+  Width = 668
+  object IB1: TIBQuery
+    Database = ModelConexaoDM.FDConnection
+    Left = 56
+    Top = 40
+  end
+  object Q1: TIBTransaction
+    Active = True
+    DefaultDatabase = ModelConexaoDM.FDConnection
+    Left = 120
+    Top = 40
+  end
+  object DS1: TDataSource
+    Left = 184
+    Top = 40
+  end
+  object IB2: TIBQuery
+    Database = ModelConexaoDM.FDConnection
+    Left = 344
+    Top = 40
+  end
+  object Q2: TIBTransaction
+    Active = True
+    DefaultDatabase = ModelConexaoDM.FDConnection
+    Left = 408
+    Top = 40
+  end
+  object DS2: TDataSource
+    Left = 472
+    Top = 40
+  end
+end

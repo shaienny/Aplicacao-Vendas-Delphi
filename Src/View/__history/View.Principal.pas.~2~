@@ -1,0 +1,44 @@
+unit View.Principal;
+
+interface
+
+uses
+  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms,
+  Dialogs, Menus, StdCtrls, ExtCtrls;
+
+type
+  TViewPrincipal = class(TForm)
+    mm1: TMainMenu;
+    Cadastros1: TMenuItem;
+    Movimentaes1: TMenuItem;
+    Financeiro1: TMenuItem;
+    Fiscal1: TMenuItem;
+    Empresas1: TMenuItem;
+    Cidades1: TMenuItem;
+    Pessoas1: TMenuItem;
+    N1: TMenuItem;
+    Subgrupos1: TMenuItem;
+    produtos1: TMenuItem;
+    Vendas1: TMenuItem;
+    ContasaReceber1: TMenuItem;
+    Configuraes1: TMenuItem;
+    NFCe1: TMenuItem;
+    pnl1: TPanel;
+    pnl2: TPanel;
+    img1: TImage;
+    pnl3: TPanel;
+    lbledtYoutube: TLabeledEdit;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  ViewPrincipal: TViewPrincipal;
+
+implementation
+
+{$R *.dfm}
+
+end.

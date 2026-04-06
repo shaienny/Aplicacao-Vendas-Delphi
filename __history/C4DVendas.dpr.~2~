@@ -1,0 +1,14 @@
+program C4DVendas;
+
+uses
+  Forms,
+  View.Principal in 'Src\View\View.Principal.pas' {ViewPrincipal};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.Title := 'Aplicação Vendas - Delphi';
+  Application.CreateForm(TViewPrincipal, ViewPrincipal);
+  Application.Run;
+end.
